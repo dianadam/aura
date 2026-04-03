@@ -1,0 +1,5 @@
+{
+  "name": "Aura Lens",
+  "description": "Analisis aura berbasis AI yang mendalam melalui interpretasi visual dan energi dalam foto.",
+  "requestFramePermissions": ["camera"]
+}
